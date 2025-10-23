@@ -12,13 +12,13 @@ const productos = [
     imagen: 'img2.jpg'
     },
     {
-    nombre: 'Camisa local PSG 25/26',
+    nombre: 'Camisa local PSG',
     descripcion: 'Camisa local del PSG temporada 2025/2026',
     precio: 1700,
      imagen: 'img3.jpg'
     }, 
     {
-    nombre: 'Camisa local Real Madrid 25/26',
+    mombre: 'Camisa local Real Madrid 25/26',
     descripcion: 'Camisa local del Real Madrid temporada 2025/2026',
     precio: 1700,
     imagen: 'img4.jpg'
@@ -54,5 +54,4 @@ function renderizarCatalogo() {
     catalogo.appendChild(tarjeta);
     });
     }
-
     window.onload = renderizarCatalogo;
